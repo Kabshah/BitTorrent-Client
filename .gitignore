@@ -1,0 +1,7 @@
+# Compiled binaries
+*.exe
+bittorrent
+
+# Downloaded files and torrent files
+downloads/
+*.torrent
